@@ -12,7 +12,7 @@ async function carregarPosts() {
 
         const dados = await resposta.json();
         console.log(dados);
-        console.log("Quantidade de posts:", dados.posts.length);
+        console.log("Quantidade de posts:", dados.posts?.length);
 
         container.innerHTML = "";
 
@@ -38,11 +38,16 @@ async function carregarPosts() {
                 ? new Date(post.criado_em).toLocaleDateString("pt-BR")
                 : "Data não disponível";
 
-            card.append(imagem, categoria, titulo, data, resumo, link);
-            const imagem = document.createElement("img");
-            imagem.src = post.imagem_url;
-            imagem.alt = post.titulo;
-            imagem.className = "imagem-post";
+            if (post.imagem_url) {
+                const imagem = document.createElement("img");
+                imagem.src = post.imagem_url;
+                imagem.alt = post.titulo;
+                imagem.className = "imagem-post";
+                card.appendChild(imagem);
+             }
+
+             card.append(categoria, titulo, data, resumo, link);
+            container.appendChild(card);
         });
 
     } catch (erro) {

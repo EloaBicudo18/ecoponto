@@ -1,0 +1,98 @@
+.card-post {
+    overflow: hidden;
+}
+
+.imagem-post {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+.conteudo-post img {
+    max-width: 100%;
+    width: 600px;
+    max-height: 350px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+/* Banner principal do artigo */
+.hero-post {
+    background: #145c38;
+    color: white;
+    text-align: center;
+    padding: 35px 40px 0;
+    border-radius: 24px;
+    margin: 40px auto 80px;
+    max-width: 1000px;
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.breadcrumb a {
+    color: #d5eadb;
+    text-decoration: none;
+}
+
+/* Categoria */
+.categoria-post {
+    display: inline-block;
+    background: white;
+    color: #145c38;
+    padding: 8px 18px;
+    border-radius: 20px;
+}
+
+/* Título */
+.hero-post h1 {
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+/* Resumo */
+.resumo-post {
+    font-size: 18px;
+    color: #e0eee4;
+}
+
+/* Autor e data */
+.meta-post {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 25px 0;
+    font-size: 14px;
+}
+
+/* Imagem sobreposta */
+.conteudo-post .imagem-principal-post {
+    display: block;
+    width: 600px;
+    max-width: 100%;
+    height: 350px;
+    object-fit: cover;
+    margin: 35px auto -50px;
+    position: relative;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* Conteúdo do artigo */
+.texto-post {
+    max-width: 750px;
+    margin: 0 auto;
+    line-height: 1.8;
+    font-size: 17px;
+    padding: 20px;
+}
